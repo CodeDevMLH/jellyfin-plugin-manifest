@@ -708,5 +708,16 @@
         "timestamp": "2026-01-06T23:58:04Z"
       }
     ]
+  },
+  {
+    "guid": "0a9e88af-7bbf-4bcb-bcd1-b943d5c6564c",
+    "name": "Studio Hubs Enhanced",
+    "description": "▶ Studio Hubs brings studios to your home screen. ★ Web UI control: Full studio management with drag-and-drop reordering, custom studio creation, and logo/video uploads. ★ Hover Previews: Video intro trailers on card hover ★ Card Designs: 6 themes with customizable sizes. ★ Navigation: Browse via in-app catalog popup modal, native studio library tabs, or list view. ★ Flexible Placement: Language-agnostic home screen placement anywhere you choose with optional title heading toggle. ⚠ Note: Requires the 'file-transformation' plugin if write permissions to the web folder are restricted.",
+    "overview": "Interactive Studio Hubs for your home screen with video hover trailers, custom studios, and customizable card designs.",
+    "owner": "CodeDevMLH",
+    "category": "General",
+    "imageUrl": "https://raw.githubusercontent.com/CodeDevMLH/jellyfin-plugin-StudioHubs/main/logo.png",
+    "versions": [
+    ]
   }
 ]
