@@ -716,7 +716,7 @@
     "overview": "Interactive Studio Hubs for your home screen with video hover trailers, custom studios, and customizable card designs.",
     "owner": "CodeDevMLH",
     "category": "General",
-    "imageUrl": "https://raw.githubusercontent.com/CodeDevMLH/jellyfin-plugin-StudioHubs/main/logo.png",
+    "imageUrl": "https://raw.githubusercontent.com/CodeDevMLH/jellyfin-plugin-studio-hubs-enhanced/main/logo.png",
     "versions": [
       {
         "version": "1.0.0.0",
