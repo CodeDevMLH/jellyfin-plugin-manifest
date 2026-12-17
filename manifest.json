@@ -742,9 +742,17 @@
     "name": "User Avatars",
     "owner": "CodeDevMLH",
     "overview": "Jellyfin plugin that allows users to easily choose, search, filter, and upload avatars with multi-language support.",
-    "description": "Jellyfin User Avatars Enhanced allows users to choose from an avatar library directly from their user profile. Features include multi-language support (EN, DE, ES, FR, IT), search, category filtering, randomized avatar picker with shuffle animation, admin avatar management with ZIP archive extraction (auto-categorized by folder), and community pack downloader.",    "imageUrl": "https://git.mahom03-spacecloud.de/CodeDevMLH/jellyfin-plugin-user-avatars/raw/branch/main/logo.png",
+    "description": "Jellyfin User Avatars Enhanced allows users to choose from an avatar library directly from their user profile. Features include multi-language support (EN, DE, ES, FR, IT), search, category filtering, randomized avatar picker with shuffle animation, admin avatar management with ZIP archive extraction (auto-categorized by folder), and community pack downloader.",
     "imageUrl": "https://raw.githubusercontent.com/CodeDevMLH/jellyfin-plugin-user-avatars/raw/branch/main/logo.png",
     "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial Release of Jellyfin User Avatars Plugin",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/CodeDevMLH/jellyfin-plugin-user-avatars/releases/download/v1.0.0.0/Jellyfin.Plugin.UserAvatars_v1.0.0.0.zip",
+        "checksum": "ab23bb9b43bbdac30d1d8577f8bc32ad",
+        "timestamp": "2026-12-17T01:09:59Z"
+      }
     ]
   }
 ]
